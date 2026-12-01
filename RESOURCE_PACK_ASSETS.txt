@@ -1,0 +1,13 @@
+STARLORH 7 Weapons Plugin - Bundled resource pack assets
+
+Imported directly from STARLORH_7_Custom_Weapons_Pack.zip.
+Weapon models and textures included:
+- Dragon Sword: assets/minecraft/models/item/dragon_sword.json, textures/item/dragon_sword.png
+- Azure Scythe: assets/minecraft/models/item/azure_scythe.json, textures/item/azure_scythe.png
+- Calamity Blade: assets/minecraft/models/item/calamity_blade.json, textures/item/calamity_blade.png
+- Crystal Frostblade: assets/minecraft/models/item/crystal_frostblade.json, textures/item/crystal_frostblade.png
+- Gloomsteel Katana: assets/minecraft/models/item/gloomsteel_katana.json, textures/item/gloomsteel_katana.png
+- Crimson Lance: assets/minecraft/models/item/crimson_lance.json, textures/item/crimson_lance.png
+- Moonlight: assets/minecraft/models/item/moonlight.json, textures/item/moonlight.png
+
+The resource-pack files are preserved in the resource-pack/ folder. Plugin integration and compilation are still pending.

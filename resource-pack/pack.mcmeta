@@ -1,0 +1,12 @@
+{
+  "pack": {
+    "description": "\u00a763D Fantasy Weapons\n\u00a78v1.20A for Vanilla",
+    "supported_formats": [
+      63,
+      88.0
+    ],
+    "pack_format": 88.0,
+    "min_format": 63,
+    "max_format": 88.0
+  }
+}
