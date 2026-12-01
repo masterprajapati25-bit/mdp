@@ -1,0 +1,11 @@
+name: MasterSMP
+version: 1.0.0
+main: com.starlorh.mastersmp.MasterSMPPlugin
+api-version: '26.2'
+commands:
+  smpstart:
+    description: Start the SMP once
+    permission: mastersmp.admin
+permissions:
+  mastersmp.admin:
+    default: op
