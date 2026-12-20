@@ -4,13 +4,7 @@ name: Build Marvel Fusion SMP
 on:
   workflow_dispatch:
   push:
-    branches:
-      - main
-    paths:
-      - '**.java'
-      - 'pom.xml'
-      - 'plugin.yml'
-      - '.github/workflows/build.yml'
+    branches: [main]
 
 permissions:
   contents: read
@@ -20,15 +14,18 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout source
+      - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Set up Java
-        uses: actions/setup-java@v4
+      - name: Setup Java
+        uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: '25'
           cache: maven
+
+      - name: Find pom.xml
+        run: find . -name pom.xml
 
       - name: Build plugin
         run: mvn -B clean package
@@ -37,5 +34,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: MarvelFusionSMP-JAR
-          path: target/*.jar
+          path: '**/target/*.jar'
           if-no-files-found: error
