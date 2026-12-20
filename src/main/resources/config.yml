@@ -1,0 +1,9 @@
+dimension:
+  world-name: MarvelDimension
+  environment: NORMAL
+  teleport-online-players-on-create: true
+thunder:
+  default-cooldown-ticks: 10
+ritual:
+  enabled: true
+  layout: "Four beacons on diamond blocks at north/east/south/west of the center; fifth Powerball on center diamond block."

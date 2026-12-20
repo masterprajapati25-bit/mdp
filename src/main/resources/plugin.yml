@@ -1,0 +1,20 @@
+name: MarvelFusionSMP
+version: 1.2.0
+main: com.starlorh.marvelfusion.MarvelFusionPlugin
+api-version: '26.2'
+authors: [STARLORH]
+description: Marvel-inspired fusion powers, ritual heart, shared dimension and Thunder enchantment.
+commands:
+  fusion:
+    description: Marvel Fusion powers and custom book commands
+    usage: /fusion
+    permission: marvelfusion.use
+  heart:
+    description: Create and manage the shared Heart world
+    usage: /heart create world <name>
+    permission: marvelfusion.admin
+permissions:
+  marvelfusion.use:
+    default: true
+  marvelfusion.admin:
+    default: op
