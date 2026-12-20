@@ -1,38 +1,48 @@
 
-name: Build Marvel Fusion SMP
+name: Marvel Fusion SMP Build
 
 on:
-  workflow_dispatch:
   push:
-    branches: [main]
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
 
 permissions:
   contents: read
 
 jobs:
   build:
+    name: Build MarvelFusionSMP
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout
+      - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Setup Java
-        uses: actions/setup-java@v5
+      - name: Set up Java 25
+        uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '25'
           cache: maven
 
-      - name: Find pom.xml
-        run: find . -name pom.xml
+      - name: Check Maven project
+        run: |
+          if [ ! -f pom.xml ]; then
+            echo "ERROR: pom.xml not found in repository root"
+            exit 1
+          fi
 
       - name: Build plugin
         run: mvn -B clean package
 
-      - name: Upload JAR
+      - name: Upload plugin JAR
+        if: success()
         uses: actions/upload-artifact@v4
         with:
           name: MarvelFusionSMP-JAR
-          path: '**/target/*.jar'
+          path: target/*.jar
           if-no-files-found: error
